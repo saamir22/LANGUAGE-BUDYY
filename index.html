@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Language Buddy — learn a language, one little win at a time</title>
+  <meta name="description" content="Language Buddy is a friendly language learning app with 28 languages, pronunciation, flashcards, quizzes and LearnMore — your tutor, working offline or with your own AI key.">
+  <meta name="theme-color" content="#4f46e5">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦉</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="app"></main>
+
+  <button id="fab" class="fab" aria-label="Open LearnMore, your AI language tutor" aria-expanded="false" aria-controls="drawer">
+    <span class="fab-pulse" aria-hidden="true"></span>
+    <span class="fab-ico" aria-hidden="true">💬</span>
+    <span class="fab-label">LearnMore</span>
+  </button>
+
+  <aside id="drawer" class="drawer" aria-hidden="true" aria-label="LearnMore assistant">
+    <header class="drawer-head">
+      <div class="lm-avatar" aria-hidden="true">LM</div>
+      <div class="lm-id">
+        <div class="lm-name">LearnMore <span class="lm-badge">AI tutor</span></div>
+        <div class="lm-sub" id="lm-sub">Built in · works offline</div>
+      </div>
+      <button class="icon-btn lm-gear" data-act="lm-settings" aria-label="LearnMore AI settings" title="LearnMore AI settings">⚙️</button>
+      <button class="icon-btn" id="drawer-close" aria-label="Close LearnMore">✕</button>
+    </header>
+
+    <div class="lm-log" id="lm-log" role="log" aria-live="polite" aria-label="Conversation with LearnMore"></div>
+
+    <div class="lm-chips" id="lm-chips"></div>
+
+    <form class="lm-form" id="lm-form" autocomplete="off">
+      <input id="lm-input" type="text" placeholder="Ask LearnMore anything…" aria-label="Message LearnMore" maxlength="200">
+      <button type="submit" class="send" aria-label="Send message">➤</button>
+    </form>
+    <p class="lm-note" id="lm-note">Built-in tutor · works offline. Add your own AI key in Profile → LearnMore AI for open-ended chat.</p>
+  </aside>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="config.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/learn.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/study.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
